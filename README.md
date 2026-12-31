@@ -34,8 +34,8 @@ I enjoy exploring new technologies, solving problems through code, and working o
 
 ## 🚀 Selected Projects
 
-- **[Churn Prediction & Retention Intelligence](https://github.com/ashutosh-codes45/Churn-Prediction-Retention-Intelligence)** – An end-to-end machine learning project focused on customer churn prediction, model evaluation, explainability, and retention strategies.
-- **[BrandWise](https://brandwise-rho.vercel.app)** – An AI-powered pre-publication brand compliance platform featuring explainable findings, document processing, and human-controlled corrections. Built solo for Inkloom AI Hackathon (Round 1).
+- **[Churn Prediction & Retention Intelligence](https://github.com/ashutosh-codes45/Churn-Prediction-Retension-Intelligence-)** – An end-to-end machine learning project focused on customer churn prediction, model evaluation, explainability, and retention strategies.
+- **[BrandWise](https://brandwise-rho.vercel.app)** – An AI-powered pre-publication brand compliance platform featuring explainable findings, document processing, and human-controlled corrections. Built solo for Inkloom AI Hackathon
 - **Credit Card Approval Predictor** – An Artificial Neural Network-based classification project.
 - **Amazon Review Sentiment Analysis** – NLP-based sentiment classification using TF-IDF and Logistic Regression.
 - **WhatsApp Chat Analyzer** – Exploratory analysis and visualization of chat data.
